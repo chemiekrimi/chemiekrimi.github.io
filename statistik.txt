@@ -1,2 +1,1 @@
-<script data-goatcounter="https://cakemixcore.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
+cakemixcore
